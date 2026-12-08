@@ -1,0 +1,81 @@
+/* =========================================================
+   SavarLyrics Studio · Design tokens
+   Visual Studio Code (Dark+ / Light+) palette
+   ========================================================= */
+
+:root[data-theme="dark"] {
+  --bg-editor: #1e1e1e;
+  --bg-sidebar: #252526;
+  --bg-titlebar: #3c3c3c;
+  --bg-input: #3c3c3c;
+  --bg-hover: #2a2d2e;
+  --bg-active: #37373d;
+  --text-primary: #d4d4d4;
+  --text-secondary: #c3c3c3;
+  --text-muted: #858585;
+  --border: #3c3c3c;
+  --accent: #007acc;
+  --accent-hover: #1177bb;
+  --selection: #264f78;
+  --focus: #007fd4;
+  --success: #89d185;
+  --warning: #cca700;
+  --error: #f48771;
+  --recording: #f14c4c;
+
+  --shadow-drop: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-modal: 0 16px 48px rgba(0, 0, 0, 0.55);
+  --overlay: rgba(10, 10, 10, 0.68);
+  --wave-unplayed: rgba(212, 212, 212, 0.33);
+  --wave-grid: rgba(212, 212, 212, 0.11);
+  --row-recording: rgba(241, 76, 76, 0.16);
+  --row-selected: rgba(0, 122, 204, 0.22);
+  --row-warning: rgba(204, 167, 0, 0.1);
+  --row-error: rgba(244, 135, 113, 0.1);
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg-editor: #fdf6e3;
+  --bg-sidebar: #f5f5dc;
+  --bg-titlebar: #eee8d5;
+  --bg-input: #fffaf0;
+  --bg-hover: #e9e2cd;
+  --bg-active: #e3dcc7;
+  --text-primary: #333333;
+  --text-secondary: #4a4a4a;
+  --text-muted: #6f6f6f;
+  --border: #d8d0ba;
+  --accent: #007acc;
+  --accent-hover: #0062a3;
+  --selection: #add6ff;
+  --focus: #0090f1;
+  --success: #388a34;
+  --warning: #bf8803;
+  --error: #a1260d;
+  --recording: #cd3131;
+
+  --shadow-drop: 0 8px 24px rgba(0, 0, 0, 0.16);
+  --shadow-modal: 0 16px 48px rgba(0, 0, 0, 0.2);
+  --overlay: rgba(255, 255, 255, 0.72);
+  --wave-unplayed: rgba(51, 51, 51, 0.3);
+  --wave-grid: rgba(51, 51, 51, 0.11);
+  --row-recording: rgba(205, 49, 49, 0.12);
+  --row-selected: rgba(0, 122, 204, 0.14);
+  --row-warning: rgba(191, 136, 3, 0.12);
+  --row-error: rgba(161, 38, 13, 0.09);
+  color-scheme: light;
+}
+
+:root {
+  --ui-font-scale: 1;
+  --font-ui: system-ui, "Segoe UI", sans-serif;
+  --font-mono: "Cascadia Code", Consolas, "Courier New", monospace;
+  --radius: 4px;
+  --radius-sm: 3px;
+  --transition: 140ms ease;
+  --header-height: 48px;
+  --player-height: 196px;
+  --control-height: 28px;
+  --panel-header-height: 42px;
+}
